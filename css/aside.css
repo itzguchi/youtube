@@ -1,0 +1,96 @@
+aside {
+  
+  --header-height: 66px;
+
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  scrollbar-color: var(--color-bg-alt);
+  flex-basis: 20%;
+  min-width: 250px;
+  height: calc(100vh - var(--header-height));
+  position: sticky;
+  top: var(--header-height);
+  padding: 10px;
+}
+
+.guide {
+  position: relative;
+  border-bottom: 2px var(--color-bg-alt) solid;
+  padding: 10px 0;
+}
+
+.horizontal-card {
+  display: flex;
+  padding: 10px 20px;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  
+}
+
+.horizontal-card:hover {
+  background-color: var(--color-bg-alt);
+  border-radius: 10px;
+}
+
+.lighter-home {
+  background-color: var(--color-bg-alt);
+  border-radius: 10px;
+}
+
+.lighter-home:hover {
+  background-color: var(--lightgrey);
+  border-radius: 10px;
+}
+
+.guide-bottom-links {
+  padding: 0 20px;
+}
+
+.guide-bottom-links a {
+  text-decoration: none;
+  color: var(--lightgrey);
+  font-size: .8rem;
+}
+
+.guide-bottom-article {
+  color: var(--color-bg-alt);
+  padding: 20px;
+  font-size: .8rem;
+}
+@media (max-width: 1024px) {
+  aside {
+    min-width: 80px;
+  }
+
+  .guide {
+    border-bottom: none;
+    padding: 0;
+  }
+
+  .destroy, .lighter-home {
+    display: none;
+  } 
+
+  .horizontal-card {
+    flex-direction: column;
+  }
+
+  .horizontal-card-text {
+    font-size: 0.7rem;
+    justify-content: center;
+    display: flex;
+  }
+}
+
+@media screen and (max-width: 390px) {
+  aside {
+    min-width: 60px;
+  }
+  .destroy, .guide::after, .lighter-home {
+    display: none;
+  } 
+}
+
+

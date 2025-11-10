@@ -1,0 +1,45 @@
+:root {
+  --color-bg-alt: #3d3d3d;
+  --color-bg: #0f0f0f;
+  --darkgrey: #212121;
+  --lightgrey: #aaaaaa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-bg);
+  font-size: 16px;
+  color: white;
+  font-family: "Roboto", Noto, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  display: flex;
+}
+
+.icon {
+  color: white;
+}
+
+h2, h3 {
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+@media screen and (max-width: 390px) {
+  .main {
+    width: 390px;
+  }
+  
+  .material-symbols-outlined {
+    font-size: 1.2rem;
+  }
+}
